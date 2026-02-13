@@ -1,0 +1,45 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h4 {
+    margin: 15px 0;
+}
+
+h4 strong {
+    color: crimson; 
+}
+
+a {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: rgb(82, 34, 60); 
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.source {
+    width: 300px;      
+    height: auto;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+#myVideo {
+    width: 50x;
+    height: fit-content;
+}
